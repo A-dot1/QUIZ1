@@ -1,0 +1,131 @@
+.hero-section {
+  min-height: 450px;
+  height: calc(100vh - 72px);
+  max-height: 600px;
+  margin: 0;
+  padding: 0;
+}
+
+.hero-section .container-fluid {
+  padding: 0 !important;
+  margin: 0;
+}
+
+.hero-content {
+  background: var(--gradient-hero);
+  color: var(--text-light);
+  position: relative;
+  overflow: hidden;
+  padding: 0 !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-content > div {
+  padding: 2rem 3rem;
+  max-width: 90%;
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+.hero-content h1,
+.hero-content .display-3,
+.hero-content p,
+.hero-content .lead {
+  color: var(--text-light) !important;
+}
+
+.hero-content::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(111, 78, 55, 0.92) 0%, rgba(74, 50, 37, 0.96) 100%);
+  z-index: 1;
+}
+
+
+.hero-image {
+  overflow: hidden;
+  position: relative;
+}
+
+.hero-image > div {
+  height: 100%;
+  min-height: 100%;
+}
+
+.hero-image::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, rgba(111, 78, 55, 0.12) 0%, transparent 50%);
+  z-index: 1;
+}
+
+/* Tablet adjustments */
+@media (max-width: 991px) {
+  .hero-section {
+    height: auto;
+    max-height: none;
+    min-height: 550px;
+  }
+
+  .hero-content > div {
+    padding: 2rem 2.5rem;
+  }
+}
+
+/* Mobile adjustments */
+@media (max-width: 767px) {
+  .hero-section {
+    min-height: auto;
+    height: auto;
+  }
+
+  .hero-content {
+    min-height: 400px;
+  }
+
+  .hero-content > div {
+    padding: 2rem 1.5rem;
+  }
+
+  .hero-image {
+    min-height: 350px;
+  }
+
+  .hero-image > div {
+    min-height: 350px;
+  }
+
+  .hero-section .row {
+    flex-direction: column-reverse;
+  }
+}
+
+/* Small mobile */
+@media (max-width: 575px) {
+  .hero-content {
+    min-height: 350px;
+  }
+
+  .hero-content > div {
+    padding: 1.5rem 1rem;
+  }
+
+  .hero-image {
+    min-height: 300px;
+  }
+
+  .hero-image > div {
+    min-height: 300px;
+  }
+}

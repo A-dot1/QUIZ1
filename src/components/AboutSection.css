@@ -1,0 +1,49 @@
+.about-section {
+  position: relative;
+  overflow: hidden;
+}
+
+.about-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  filter: blur(8px);
+  transform: scale(1.1);
+  z-index: 0;
+}
+
+.about-background::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--bg-light-overlay);
+  backdrop-filter: blur(2px);
+}
+
+.about-content {
+  position: relative;
+  z-index: 1;
+}
+
+.about-section h2 {
+  position: relative;
+  z-index: 2;
+}
+
+@media (max-width: 767px) {
+  .about-background {
+    filter: blur(6px);
+  }
+
+  .about-background::after {
+    background: rgba(255, 251, 245, 0.94);
+  }
+}
